@@ -25,4 +25,3 @@ function supprimerapprenant(bouton) {
     bouton.parentElement.remove();
 }
 // Recherche d'un apprenant par son nom
-// Commentaire inutile pour tester revert
